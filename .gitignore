@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.pytest_cache/
+.coverage
+
+# 编辑器/IDE
+.vscode/
+.idea/
+*.swp
+
+# 生成产物 / 二进制大文件
+*.pyc
+*.pptx
+*.docx
+*.pdf
+*.doc
+*.zip
+*.rar
+tools/_tweak_*.py
+PPT预览图/
+results/
+data/__pycache__/
+
+# 临时
+*.tmp
+*.bak
+.DS_Store
+Thumbs.db

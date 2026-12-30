@@ -1,0 +1,18 @@
+{
+  "scenario": "hospital_walk",
+  "frames": 4,
+  "semantic_precision": 1.0,
+  "semantic_recall": 1.0,
+  "cache_hit_rate": 0.0,
+  "stationary_cache_hit_rate": 0.9,
+  "vlm_call_ratio": 1.0,
+  "max_context_objects": 3,
+  "hazard_alert_count": 4,
+  "hazard_recall": 1.0,
+  "navigation_success_rate": 1.0,
+  "cold_start_exploration": "exploration",
+  "cold_start_to_navigation": true,
+  "zones_discovered": 3,
+  "objects_discovered": 10,
+  "zone_links": 2
+}

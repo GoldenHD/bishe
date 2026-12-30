@@ -1,0 +1,107 @@
+{
+  "floor": "1F",
+  "zones": [
+    {"id": "L1", "name": "大厅", "type": "lobby"},
+    {"id": "C1", "name": "主走廊", "type": "corridor"},
+    {"id": "R13", "name": "洗手间", "type": "restroom"},
+    {"id": "R21", "name": "诊室", "type": "room"},
+    {"id": "S1", "name": "楼梯间", "type": "stairs"}
+  ],
+  "objects": [
+    {
+      "id": "o_lobby",
+      "name": "大厅",
+      "aliases": ["门厅", "入口", "lobby"],
+      "position": [3.0, 3.0, 0.0],
+      "zone_id": "L1",
+      "traversable": true,
+      "hint": "入口处"
+    },
+    {
+      "id": "o_reception",
+      "name": "挂号处",
+      "aliases": ["前台", "接待处", "reception"],
+      "position": [4.0, 5.0, 0.0],
+      "zone_id": "L1",
+      "traversable": true,
+      "hint": "大厅北侧"
+    },
+    {
+      "id": "o_chair",
+      "name": "候诊座椅",
+      "aliases": ["座椅", "椅子", "座位", "chair"],
+      "position": [9.0, 3.4, 0.0],
+      "zone_id": "C1",
+      "traversable": true,
+      "hint": "走廊中段北侧"
+    },
+    {
+      "id": "o_stairs",
+      "name": "楼梯",
+      "aliases": ["楼梯间", "台阶", "stairs"],
+      "position": [13.0, 3.6, 0.0],
+      "zone_id": "S1",
+      "traversable": false,
+      "hint": "不可通行，视障用户需避开"
+    },
+    {
+      "id": "o_clinic",
+      "name": "诊室",
+      "aliases": ["诊室 R21", "医生办公室", "clinic"],
+      "position": [10.0, 0.0, 0.0],
+      "zone_id": "R21",
+      "traversable": true,
+      "hint": "走廊南侧"
+    },
+    {
+      "id": "o_restroom",
+      "name": "洗手间",
+      "aliases": ["卫生间", "厕所", "restroom", "toilet"],
+      "position": [16.0, 6.0, 0.0],
+      "zone_id": "R13",
+      "traversable": true,
+      "hint": "走廊东端向北"
+    },
+    {
+      "id": "o_water",
+      "name": "饮水机",
+      "aliases": ["接水处", "热水", "water"],
+      "position": [7.0, 4.5, 0.0],
+      "zone_id": "C1",
+      "traversable": true,
+      "hint": "走廊西段"
+    },
+    {
+      "id": "o_exit",
+      "name": "安全出口",
+      "aliases": ["出口", "exit"],
+      "position": [18.0, 3.0, 0.0],
+      "zone_id": "C1",
+      "traversable": true,
+      "hint": "走廊最东端"
+    }
+  ],
+  "waypoints": [
+    {"id": "w1", "position": [3.0, 3.0, 0.0], "zone_id": "L1", "walkable": true},
+    {"id": "w2", "position": [7.0, 3.0, 0.0], "zone_id": "C1", "walkable": true},
+    {"id": "w3", "position": [12.0, 3.0, 0.0], "zone_id": "C1", "walkable": true},
+    {"id": "w4", "position": [16.0, 3.0, 0.0], "zone_id": "C1", "walkable": true},
+    {"id": "w5", "position": [16.0, 6.0, 0.0], "zone_id": "R13", "walkable": true},
+    {"id": "w6", "position": [10.0, 0.0, 0.0], "zone_id": "R21", "walkable": true},
+    {"id": "w7", "position": [13.0, 5.0, 0.0], "zone_id": "S1", "walkable": false},
+    {"id": "w8", "position": [7.0, 0.5, 0.0], "zone_id": "C1", "walkable": true},
+    {"id": "w9", "position": [16.0, 0.5, 0.0], "zone_id": "C1", "walkable": true}
+  ],
+  "links": [
+    {"from": "w1", "to": "w2", "semantic_risk": 0.0},
+    {"from": "w2", "to": "w3", "semantic_risk": 0.0},
+    {"from": "w3", "to": "w4", "semantic_risk": 0.0},
+    {"from": "w4", "to": "w5", "semantic_risk": 0.0},
+    {"from": "w3", "to": "w6", "semantic_risk": 0.1},
+    {"from": "w3", "to": "w7", "semantic_risk": 1.0},
+    {"from": "w2", "to": "w8", "semantic_risk": 1.0},
+    {"from": "w8", "to": "w9", "semantic_risk": 1.0},
+    {"from": "w9", "to": "w4", "semantic_risk": 1.0},
+    {"from": "w4", "to": "w3", "semantic_risk": 0.0}
+  ]
+}
